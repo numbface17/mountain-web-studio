@@ -1,0 +1,17 @@
+---
+/*
+  Página de inicio (ruta "/").
+  Una página solo importa el Layout y ordena las secciones.
+  Para añadir una sección: créala en src/components/inicio/ e impórtala aquí.
+*/
+import Layout from "../layouts/Layout.astro";
+import Portada from "../components/inicio/Portada.astro";
+import Comprobacion from "../components/inicio/Comprobacion.astro";
+import Pasos from "../components/inicio/Pasos.astro";
+---
+
+<Layout title="BAD VIBES FOREVER">
+  <Portada />
+  <Comprobacion />
+  <Pasos />
+</Layout>

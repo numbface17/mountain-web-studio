@@ -1,0 +1,24 @@
+---
+import { Image } from "astro:assets";
+import Seccion from "./ui/Seccion.astro";
+import foto from "../assets/obito.jpg";
+---
+
+<Seccion id="sobre-mi" titulo="Luz y esperanza en este mundo oscuro">
+  <div class="grid grid-cols-1 items-center gap-8 md:grid-cols-2 md:gap-12">
+    <div data-revelar>
+      <Image
+        src={foto}
+        alt="Rostro con cabello blanco, agrietado y sus ojos icónicos tristes y molestos"
+        class="w-full border-3 border-tinta shadow-duro"
+      />
+    </div>
+    <div data-revelar>
+      <p class="text-base text-gris-800 md:text-lg">
+        Kamui Web es un refugio digital creado para quienes no logran poner en palabras lo que
+        sienten debido al miedo, el dolor o el rechazo del mundo, un espacio donde puedes mostrarte
+        tal como eres y soltar aquello que callas en silencio.
+      </p>
+    </div>
+  </div>
+</Seccion>
