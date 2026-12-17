@@ -6,14 +6,17 @@
 import Seccion from "./ui/Seccion.astro";
 
 const checks = [
-  { nombre: "Astro", detalle: "La página se arma con componentes y se sirve." },
-  { nombre: "Tailwind", detalle: "Colores, bordes y sombras salen de los tokens de global.css." },
-  { nombre: "Tipografías", detalle: "Space Grotesk y JetBrains Mono cargan desde public/fonts." },
-  { nombre: "Motion", detalle: "Estas tarjetas aparecieron una tras otra al bajar." },
+  { nombre: "Japanese dem", detalle: "La página se arma con componentes y se sirve." },
+  {
+    nombre: "Una carta para ti",
+    detalle: "Colores, bordes y sombras salen de los tokens de global.css.",
+  },
+  { nombre: "People numb", detalle: "Space Grotesk y JetBrains Mono cargan desde public/fonts." },
+  { nombre: "Hoenn", detalle: "Estas tarjetas aparecieron una tras otra al bajar." },
 ];
 ---
 
-<Seccion id="comprobacion" etiqueta="01" titulo="Comprobación del entorno">
+<Seccion id="comprobacion" etiqueta="01" titulo="MAKE OUT HILL">
   <ul class="grid gap-6 sm:grid-cols-2" data-revelar-cascada>
     {
       checks.map((check, indice) => (
