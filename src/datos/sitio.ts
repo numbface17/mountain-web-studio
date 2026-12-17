@@ -5,8 +5,8 @@
 */
 
 export const sitio = {
-  nombre: "Nombre de la marca", // POR DEFINIR
-  descripcion: "Descripción de la marca para buscadores.", // POR DEFINIR: máx. 155 caracteres
+  nombre: "Bad Vibes Forever", // POR DEFINIR
+  descripcion: "Be King to yourself", // POR DEFINIR: máx. 155 caracteres
   correo: "", // POR DEFINIR
   pie: "", // POR DEFINIR: texto del pie de página
   animacion: "sutil" as "ninguna" | "sutil" | "marcada", // POR DEFINIR: sección 6 del brief
